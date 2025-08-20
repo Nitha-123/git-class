@@ -18,6 +18,5 @@ command for list untracked files
   git add - A 
 
   command for adding all staged files to local respository
-  git commit -m "added"
-  
+  git commit -m "commit msg"
   
